@@ -9,7 +9,7 @@ https://doc.rust-lang.org/book/ch01-01-installation.html#installing-rustup-on-li
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh 
 ```
 
-This command will install cargo (package manager like gradle/maven), rustc (compiler), rustup (versions manager of Rust lang) CLIs.
+This command will install **cargo** (package manager like gradle/maven), **rustc** (compiler), **rustup** (versions manager of Rust lang) CLIs.
 
 ## Output: 
 ```cmd
